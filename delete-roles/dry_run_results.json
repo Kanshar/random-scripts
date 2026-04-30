@@ -1,0 +1,781 @@
+{
+  "affected": [
+    {
+      "status": "found",
+      "profile_name": "foxtel-stbnet-nonprod",
+      "account_id": "098090999922",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "broadcast-protected-workloads-nonprod",
+      "account_id": "101645233231",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "broadcast-shared-services-dev",
+      "account_id": "312838508458",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "foxsports-domestic-prod",
+      "account_id": "185314292360",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "foxsports-security",
+      "account_id": "222627120096",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "broadcast-standard-workloads-a-dev",
+      "account_id": "181687487459",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "foxsports-mam-prod",
+      "account_id": "130697067319",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "foxsports-shared-services",
+      "account_id": "140360186170",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "broadcast-network-and-security-nonprod",
+      "account_id": "165429060500",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "foxsports-mam-dev",
+      "account_id": "313608608242",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "broadcast-protected-workloads-dev",
+      "account_id": "341702020207",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "foxtel-nagra-op3-nonprod",
+      "account_id": "417790756854",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "foxtel-nagra-op3-prod",
+      "account_id": "403152836239",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "foxsports-mam-nonprod",
+      "account_id": "340460493191",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "broadcast-shared-services-prod",
+      "account_id": "567903824281",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "broadcast-external-workloads-nonprod",
+      "account_id": "581860015670",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "foxtel-nagra-op3-dev",
+      "account_id": "491694412659",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "broadcast-external-workloads-prod",
+      "account_id": "497235215695",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "broadcast-shared-services-nonprod",
+      "account_id": "563873697639",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "broadcast-protected-workloads-prod",
+      "account_id": "544291964908",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "broadcast-network-and-security-prod",
+      "account_id": "594621335554",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "foxtel-broadcast-buildpipeline",
+      "account_id": "619116650241",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "broadcast-network-and-security-dev",
+      "account_id": "813461153855",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "foxsports-domestic-nonprod",
+      "account_id": "698398400888",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "broadcast-external-workloads-dev",
+      "account_id": "668770108447",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "broadcast-standard-workloads-a-prod",
+      "account_id": "924993446079",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    },
+    {
+      "status": "found",
+      "profile_name": "broadcast-standard-workloads-a-nonprod",
+      "account_id": "983838949272",
+      "roles": [
+        "Global_CSEO_orca_security"
+      ]
+    }
+  ],
+  "clean": [
+    {
+      "status": "clean",
+      "profile_name": "dazn-m2a-dcx-prod",
+      "account_id": "014654171555",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-prod-telephony",
+      "account_id": "118783510466",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-prod-online",
+      "account_id": "088293061888",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-dev-broadcast-ss",
+      "account_id": "128032546472",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-sistech-prod",
+      "account_id": "064116931357",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-content-distribution",
+      "account_id": "055833658579",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-nonprod-sharedservices",
+      "account_id": "104293932753",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-np-networkservices",
+      "account_id": "045210697578",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxsports-gitops",
+      "account_id": "053457794187",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "daznm2adev",
+      "account_id": "124265833767",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-broadcast-playout-prod",
+      "account_id": "084834626087",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-audit",
+      "account_id": "036942427053",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "streamotion-orkes-prod",
+      "account_id": "130615702727",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "dazn-broadcast-playout-amagi-prod-red",
+      "account_id": "116981783719",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-management-pty-ltd",
+      "account_id": "127050231120",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "dazn-broadcast-linear-playout-amagi-stage",
+      "account_id": "051826706938",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-broadcast-playout-dev",
+      "account_id": "042428207952",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-sistech-dev",
+      "account_id": "021228166446",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "dazn-broadcast-playout-amagi-prod-green",
+      "account_id": "247729082086",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-np-telephony",
+      "account_id": "204477409761",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "dazn-broadcast-playout-amagi-prod-yellow",
+      "account_id": "135808914957",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "shared-networking-prod",
+      "account_id": "179292707865",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-np-ott",
+      "account_id": "151820095851",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-prd-broadband",
+      "account_id": "141753636593",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-stbnet-dev",
+      "account_id": "165233047742",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "streamotion-video-nonprod",
+      "account_id": "141926397452",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-prod-custiam",
+      "account_id": "246198582989",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-integration-prod",
+      "account_id": "312116283766",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "prod-foxtelmedia",
+      "account_id": "252668490865",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-dev-dwh",
+      "account_id": "295118174197",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "martian-data-lake-dev",
+      "account_id": "294530054210",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "streamotion-datalake-prod",
+      "account_id": "472768689423",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "streamotion-vimond-prod",
+      "account_id": "333519837366",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-dev-telephony",
+      "account_id": "440678296209",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-flex-nonprod",
+      "account_id": "452897071858",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-dev-custiam",
+      "account_id": "375945143847",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "shared-networking-nonprod",
+      "account_id": "484564135535",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-dev-ott",
+      "account_id": "322719310745",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "martian-data-lake-prod",
+      "account_id": "464543162476",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-prod-services-corp",
+      "account_id": "418983369050",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "streamotion-vimond-nonprod",
+      "account_id": "353028121301",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-prod-networkservices",
+      "account_id": "340623752841",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "daznm2a",
+      "account_id": "412214881410",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-dev-online",
+      "account_id": "411190314736",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-np-custiam",
+      "account_id": "330130866716",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-nonprod-viewingdata",
+      "account_id": "362191626499",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "nonp-foxtelmedia",
+      "account_id": "519495240565",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "dazn-broadcast-playout-amagi-dev",
+      "account_id": "511427697075",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "dazn-broadcast-playout-amagi-prod-blue",
+      "account_id": "557941069495",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-integration-nonprod",
+      "account_id": "572914113150",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "streamotion-video-prod",
+      "account_id": "506874506478",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "streamotion-tableau-prod",
+      "account_id": "516997099753",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxsports-web-nonprod",
+      "account_id": "536077368483",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-prod-sharedservices",
+      "account_id": "580027547457",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-prod-dwh",
+      "account_id": "553029393047",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-services-online",
+      "account_id": "511214684648",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-broadcast-playout-nonprod",
+      "account_id": "604967551142",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-dev-custvaluemgt",
+      "account_id": "616143778897",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "streamotion-platform-prod",
+      "account_id": "605204218552",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-np-custvaluemgt",
+      "account_id": "758013384611",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-prod-isonline",
+      "account_id": "742790630777",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-dev-services-corp",
+      "account_id": "622983167531",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-nonprod-online",
+      "account_id": "750306242791",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxsports-gitops-dev",
+      "account_id": "686476220461",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxsports-sandbox",
+      "account_id": "642818272456",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-prod-security",
+      "account_id": "702756076796",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-stbnet-prod",
+      "account_id": "736446926347",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-dev-viewingdata",
+      "account_id": "623155626054",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "international-ott-prod",
+      "account_id": "618381512399",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "purchasing-savings-plan",
+      "account_id": "776664295080",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "martian-data-lake-nonprod",
+      "account_id": "711866164579",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-np-broadcast-ss",
+      "account_id": "762810063230",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-np-services-corp",
+      "account_id": "680819398480",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "streamotion-tableau-nonprod",
+      "account_id": "664870415634",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-prod-custvaluemgt",
+      "account_id": "666761109297",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-prod-viewingdata",
+      "account_id": "994902848310",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxsports-identity",
+      "account_id": "845133584691",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "dazn-broadcast-linear-playout-amagi-prod",
+      "account_id": "842676017835",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "international-ott-nonprod",
+      "account_id": "885653422012",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-sistech-pts",
+      "account_id": "857430541649",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxsports-gitops-test",
+      "account_id": "901798091585",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-flex-prod",
+      "account_id": "943036592258",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "streamotion-platform-nonprod",
+      "account_id": "841472843274",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "martian-foxsports-nonprod",
+      "account_id": "856308764217",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "martian-foxsports-prod",
+      "account_id": "856380941954",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "streamotion-orkes-nonprod",
+      "account_id": "925283478457",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-prod-databunker",
+      "account_id": "924365618754",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-flex-dev",
+      "account_id": "916697696300",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-prd-ott",
+      "account_id": "868879816399",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-prd-broadcast-ss",
+      "account_id": "931100751670",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "streamotion-datalake-nonprod",
+      "account_id": "998355367879",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxtel-np-dwh",
+      "account_id": "941352143373",
+      "roles": []
+    },
+    {
+      "status": "clean",
+      "profile_name": "foxsports-web-prod",
+      "account_id": "833533680073",
+      "roles": []
+    }
+  ],
+  "skipped": []
+}

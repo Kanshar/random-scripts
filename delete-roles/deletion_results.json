@@ -1,0 +1,222 @@
+{
+  "deleted_all": [
+    {
+      "profile_name": "broadcast-protected-workloads-nonprod",
+      "account_id": "101645233231",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "foxsports-security",
+      "account_id": "222627120096",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "broadcast-network-and-security-nonprod",
+      "account_id": "165429060500",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "foxsports-domestic-prod",
+      "account_id": "185314292360",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "broadcast-shared-services-dev",
+      "account_id": "312838508458",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "foxtel-stbnet-nonprod",
+      "account_id": "098090999922",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "foxsports-mam-dev",
+      "account_id": "313608608242",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "foxsports-mam-prod",
+      "account_id": "130697067319",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "broadcast-standard-workloads-a-dev",
+      "account_id": "181687487459",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "foxsports-shared-services",
+      "account_id": "140360186170",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "broadcast-protected-workloads-prod",
+      "account_id": "544291964908",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "broadcast-shared-services-nonprod",
+      "account_id": "563873697639",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "broadcast-external-workloads-prod",
+      "account_id": "497235215695",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "foxtel-nagra-op3-prod",
+      "account_id": "403152836239",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "broadcast-external-workloads-nonprod",
+      "account_id": "581860015670",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "broadcast-shared-services-prod",
+      "account_id": "567903824281",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "foxsports-mam-nonprod",
+      "account_id": "340460493191",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "foxtel-nagra-op3-nonprod",
+      "account_id": "417790756854",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "broadcast-protected-workloads-dev",
+      "account_id": "341702020207",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "foxtel-nagra-op3-dev",
+      "account_id": "491694412659",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "broadcast-standard-workloads-a-nonprod",
+      "account_id": "983838949272",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "foxtel-broadcast-buildpipeline",
+      "account_id": "619116650241",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "broadcast-external-workloads-dev",
+      "account_id": "668770108447",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "foxsports-domestic-nonprod",
+      "account_id": "698398400888",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "broadcast-network-and-security-dev",
+      "account_id": "813461153855",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "broadcast-network-and-security-prod",
+      "account_id": "594621335554",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    },
+    {
+      "profile_name": "broadcast-standard-workloads-a-prod",
+      "account_id": "924993446079",
+      "deleted": [
+        "Global_CSEO_orca_security"
+      ],
+      "failed": []
+    }
+  ],
+  "partial": [],
+  "failed": []
+}
